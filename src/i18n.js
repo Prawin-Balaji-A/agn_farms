@@ -128,7 +128,11 @@ const resources = {
       "footer.links": "Quick Links",
       "footer.scan": "Scan to Connect",
       "footer.location": "Location",
-      "footer.rights": "AGN Farms. All rights reserved."
+      "footer.rights": "AGN Farms. All rights reserved.",
+
+      "plant.co2": "Carbon Dioxide In",
+      "plant.o2": "Oxygen Out",
+      "plant.h2o": "Water Absorption"
     }
   },
   ta: {
@@ -257,7 +261,11 @@ const resources = {
       "footer.links": "விரைவான இணைப்புகள்",
       "footer.scan": "இணைய ஸ்கேன் செய்யவும்",
       "footer.location": "இடம்",
-      "footer.rights": "AGN Farms. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை."
+      "footer.rights": "AGN Farms. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+
+      "plant.co2": "கார்பன் டை ஆக்சைடு உள்ளே",
+      "plant.o2": "ஆக்ஸிஜன் வெளியே",
+      "plant.h2o": "நீர் உறிஞ்சுதல்"
     }
   }
 };
@@ -266,7 +274,7 @@ i18n
   .use(initReactI18next)
   .init({
     resources,
-    lng: "en", // default language
+    lng: "ta", // default language
     fallbackLng: "en",
     interpolation: {
       escapeValue: false 

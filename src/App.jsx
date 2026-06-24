@@ -4,7 +4,6 @@ import Hero from './components/Hero';
 import ProblemSolution from './components/ProblemSolution';
 import AnimatedPlant from './components/AnimatedPlant';
 import Services from './components/Services';
-import WhyChooseUs from './components/WhyChooseUs';
 import Benefits from './components/Benefits';
 import About from './components/About';
 import Statistics from './components/Statistics';
@@ -22,7 +21,6 @@ function App() {
       <ProblemSolution />
       <AnimatedPlant />
       <Services />
-      <WhyChooseUs />
       <Benefits />
       <About />
       <Statistics />
